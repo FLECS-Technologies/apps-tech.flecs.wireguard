@@ -2,7 +2,7 @@ ARG ARCH
 ARG VERSION
 ARG VARIANT
 
-FROM scratch:${VERSION}
+FROM linuxserver/wireguard:${VERSION}
 
 ARG ARCH
 ARG VERSION
